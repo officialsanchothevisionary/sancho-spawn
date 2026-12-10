@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="spawn-menu-wrapper" style="display: none;">
+        <div id="spawn-selection-chassis">
+            <div class="spawn-header">
+                <h2>OFFICIAL RP</h2>
+                <h3>Select Your Arrival Sector</h3>
+                <p>Operational Network Matrix</p>
+            </div>
+            
+            <div class="spawn-grid-list" style="max-height: 420px; overflow-y: auto; padding-right: 4px;">
+                
+                <!-- 📡 SECURITY TOKEN: LAST DISCONNECT METRICS -->
+                <div class="spawn-card" data-loc="last_loc" style="border-color: #d4af37;">
+                    <span class="loc-icon">💾</span>
+                    <div class="loc-details"><strong style="color: #d4af37;">Last Location</strong><span>Synchronize Previous State</span></div>
+                </div>
+
+                <!-- 🦅 CUSTOM BUSINESS SECTOR DEPLOYMENT -->
+                <div class="spawn-card" data-loc="top_flight" style="border-color: #ff3333;">
+                    <span class="loc-icon">🛡️</span>
+                    <div class="loc-details"><strong style="color: #ff3333;">Top Flight Security</strong><span>HQ Tactical Deployment</span></div>
+                </div>
+
+                <!-- 🌃 CITY SECTORS -->
+                <div class="spawn-card" data-loc="airport">
+                    <span class="loc-icon">✈️</span>
+                    <div class="loc-details"><strong>International Airport</strong><span>Terminal Arrival Grid</span></div>
+                </div>
+                <div class="spawn-card" data-loc="train">
+                    <span class="loc-icon">🚇</span>
+                    <div class="loc-details"><strong>Legion Square Station</strong><span>Central Downtown Hub</span></div>
+                </div>
+                <div class="spawn-card" data-loc="pier">
+                    <span class="loc-icon">🎡</span>
+                    <div class="loc-details"><strong>Del Perro Pier</strong><span>Coastside Oceanfront Grid</span></div>
+                </div>
+                <div class="spawn-card" data-loc="vinewood">
+                    <span class="loc-icon">🏰</span>
+                    <div class="loc-details"><strong>Vinewood Hills</strong><span>Luxury Horizon Sector</span></div>
+                </div>
+                <div class="spawn-card" data-loc="davis">
+                    <span class="loc-icon">🛹</span>
+                    <div class="loc-details"><strong>Davis South Central</strong><span>Strawberry Commercial Grid</span></div>
+                </div>
+
+                <!-- 🌾 COUNTY EXPANSION LOCATIONS -->
+                <div class="spawn-card" data-loc="sandy">
+                    <span class="loc-icon">🪘</span>
+                    <div class="loc-details"><strong>Sandy Shores Motel</strong><span>Desert Outlaw Sector</span></div>
+                </div>
+                <div class="spawn-card" data-loc="grapeseed">
+                    <span class="loc-icon">🚜</span>
+                    <div class="loc-details"><strong>Grapeseed Airfield</strong><span>Blaine County Runway</span></div>
+                </div>
+                <div class="spawn-card" data-loc="paleto">
+                    <span class="loc-icon">🌲</span>
+                    <div class="loc-details"><strong>Paleto Bay Blvd</strong><span>North Coast Wilderness Grid</span></div>
+                </div>
+                <div class="spawn-card" data-loc="chiliad">
+                    <span class="loc-icon">⛰️</span>
+                    <div class="loc-details"><strong>Chiliad Wilderness</strong><span>Mountain Summit Outpost</span></div>
+                </div>
+            </div>
+
+            <button id="confirm-spawn-btn" disabled>CONFIRM ARRIVAL</button>
+        </div>
+    </div>
+    <script src="ui.js"></script>
+</body>
+</html>

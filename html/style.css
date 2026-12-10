@@ -1,0 +1,172 @@
+/* ============================================================================
+   👑 OFFICIAL RP GRAFFITI / OLD ENGLISH MASTER STYLING SCRIPT
+   ============================================================================ */
+@import url('https://googleapis.com');
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+    overflow: hidden;
+    background: transparent !important;
+    width: 100vw; 
+    height: 100vh;
+}
+
+#spawn-menu-wrapper {
+    position: absolute; 
+    width: 100%; 
+    height: 100%;
+    /* Dark radial vignetting effect to isolate focus */
+    background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(12,2,2,0.85) 100%);
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+}
+
+/* Main Outer Selector Board Frame Container */
+#spawn-selection-chassis {
+    width: 410px; 
+    background: rgba(20, 20, 22, 0.95); 
+    /* Hard-etched double frame border using official gold */
+    border: 3px double #d4af37;
+    border-radius: 20px; 
+    padding: 30px 22px; 
+    text-align: center; 
+    color: #ffffff;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.15), inset 0 0 15px rgba(0,0,0,0.9);
+}
+
+/* ============================================================================
+   🔤 TYPOGRAPHY CORES (GRAFFITI MIXED WITH OLD ENGLISH)
+   ============================================================================ */
+.spawn-header h2 { 
+    /* Old English gothic headline profile */
+    font-family: 'UnifrakturMaguntia', serif; 
+    font-size: 34px; 
+    color: #ff3333; /* Deep Blood Red */
+    text-shadow: 2px 2px 0px #000, 0 0 10px rgba(255, 51, 51, 0.4);
+    letter-spacing: 2px;
+}
+
+.spawn-header h3 {
+    /* Aggressive graffiti markers second level subheadings */
+    font-family: 'Permanent Marker', cursive;
+    font-size: 16px;
+    color: #d4af37; /* Metallic Gold */
+    text-transform: uppercase;
+    transform: rotate(-1.5deg); /* Slight angle sketch tilt */
+    margin-top: 2px;
+    letter-spacing: 1px;
+}
+
+.spawn-header p { 
+    font-size: 9px; 
+    font-family: monospace;
+    text-transform: uppercase;
+    color: #8e8e93; 
+    margin-top: 8px; 
+    margin-bottom: 22px; 
+    letter-spacing: 2px;
+}
+
+/* ============================================================================
+   🎴 LAYOUT DECK MATRIX CARDS
+   ============================================================================ */
+.spawn-grid-list { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 14px; 
+}
+
+.spawn-card {
+    cursor: pointer; 
+    display: flex; 
+    align-items: center; 
+    padding: 16px;
+    background: #16161a; 
+    border: 2px solid #2a2a30; 
+    border-radius: 12px;
+    transition: all 0.15s ease-in-out; 
+    text-align: left;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.6);
+}
+
+/* Hover highlights focus directly onto official theme colors */
+.spawn-card:hover { 
+    border-color: #4cd964; /* Terminal Green Edge */
+    background: #1c1c22; 
+    transform: scale(1.02);
+}
+
+/* Highlight variables triggered when selection changes */
+.spawn-card.selected { 
+    border-color: #4cd964; /* Bold Green */
+    background: rgba(76, 217, 100, 0.06); 
+    box-shadow: 0 0 12px rgba(76, 217, 100, 0.25), inset 0 0 8px rgba(0,0,0,0.4);
+}
+
+.loc-icon { 
+    font-size: 22px; 
+    margin-right: 16px; 
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+
+.loc-details strong { 
+    display: block; 
+    font-family: 'Permanent Marker', cursive;
+    font-size: 14px; 
+    color: #ffffff; 
+    letter-spacing: 0.5px;
+}
+
+/* Hover adjustments scaling name properties to match green signature profiles */
+.spawn-card:hover .loc-details strong, .spawn-card.selected .loc-details strong {
+    color: #4cd964; 
+}
+
+.loc-details span { 
+    font-size: 10px; 
+    color: #8e8e93; 
+}
+
+/* ============================================================================
+   🏁 TRANSACTION DEPLOYMENT ACTION SWITCHES
+   ============================================================================ */
+#confirm-spawn-btn {
+    width: 100%; 
+    background: #2a2a30; 
+    color: #55555c;
+    border: 1px solid #3a3a42; 
+    padding: 15px; 
+    border-radius: 12px; 
+    margin-top: 24px;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 15px; 
+    letter-spacing: 1.5px;
+    transition: all 0.20s ease-out;
+}
+
+/* Triggered actively by ui.js when an location option becomes checked */
+#confirm-spawn-btn.active { 
+    cursor: pointer;
+    background: #ff3333; /* Flash Deep Red */
+    color: #ffffff; 
+    border: 2px solid #d4af37; /* Metallic Gold Accent Frame */
+    text-shadow: 1px 1px 2px #000;
+    box-shadow: 0 0 20px rgba(255, 51, 51, 0.4);
+}
+
+#confirm-spawn-btn.active:hover {
+    background: #e62e2e;
+    box-shadow: 0 0 25px rgba(255, 51, 51, 0.6);
+    transform: translateY(-1px);
+}
+
+#confirm-spawn-btn:disabled { 
+    cursor: not-allowed; 
+    opacity: 0.5; 
+}
